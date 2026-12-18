@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美顶级私人影院_家庭影院定制_高端影音设计</title>
+<meta name="description" content="LUMIÈRE 欧美顶级私人影院品牌官网，专注高端家庭影院定制、声学设计与视听方案，提供别墅影音室设计、杜比全景声设备与全周期施工服务。">
+<meta name="keywords" content="欧美顶级私人影院,家庭影院定制,高端影音设计,别墅影院,杜比全景声">
+<meta name="theme-color" content="#12151c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12151c;
+  --ink-2:#1c2130;
+  --ink-3:#2a3145;
+  --gold:#c8a25c;
+  --gold-2:#e2c384;
+  --paper:#f5f6f8;
+  --line:rgba(255,255,255,.12);
+  --muted:#9aa3b5;
+  --text:#e9ecf2;
+  --shadow:0 18px 50px rgba(0,0,0,.35);
+  --radius:14px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--ink);
+  color:var(--text);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.02em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:2px solid var(--gold-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(92%,var(--max));margin:0 auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(18,21,28,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;letter-spacing:.14em;font-size:1.05rem;color:var(--gold-2);
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--gold),#7a5a22);
+  display:grid;place-items:center;color:#171a22;font-size:.72rem;font-weight:900;
+}
+.main-nav ul{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.92rem;color:#cfd5e2;
+  transition:background .25s,color .25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(200,162,92,.14);color:var(--gold-2)}
+.main-nav a.active{background:rgba(200,162,92,.2);color:var(--gold-2)}
+.nav-toggle{
+  display:none;width:44px;height:40px;border-radius:10px;
+  border:1px solid var(--line);align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{width:20px;height:2px;background:var(--gold-2);transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(3.2rem,9vw,6.6rem) 0 clamp(3rem,7vw,5.4rem);
+  background:
+    radial-gradient(900px 520px at 82% 12%,rgba(200,162,92,.22),transparent 62%),
+    radial-gradient(700px 480px at 6% 88%,rgba(63,96,168,.26),transparent 60%),
+    linear-gradient(160deg,#141821 0%,#1b2130 58%,#12151c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(circle at 50% 40%,#000,transparent 74%);
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--gold-2);border:1px solid rgba(200,162,92,.42);border-radius:999px;
+  padding:.3rem .9rem;margin-bottom:1.1rem;background:rgba(200,162,92,.08);
+}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3.15rem);margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:var(--gold-2)}
+.hero .lead{font-size:clamp(.98rem,1.6vw,1.12rem);color:#c6cddc;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--gold),#a37a35);color:#171a22;box-shadow:0 10px 26px rgba(200,162,92,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 16px 34px rgba(200,162,92,.4)}
+.btn-ghost{border:1px solid rgba(200,162,92,.5);color:var(--gold-2)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(200,162,92,.14);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats dt{font-size:1.55rem;font-weight:800;color:var(--gold-2)}
+.hero-stats dd{margin:0;font-size:.82rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line);
+  aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;left:-6%;bottom:8%;
+  background:rgba(18,21,28,.92);border:1px solid rgba(200,162,92,.4);
+  border-radius:14px;padding:.85rem 1.1rem;backdrop-filter:blur(10px);
+  box-shadow:var(--shadow);font-size:.82rem;color:#d7dceb;max-width:70%;
+}
+.hero-badge b{color:var(--gold-2);display:block;font-size:.95rem}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.8rem,6vw,5rem) 0}
+.section-head{max-width:70ch;margin-bottom:2.2rem}
+.section-head .kicker{font-size:.78rem;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:.5rem}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.15rem)}
+.section-head p{color:#aeb6c7;font-size:.98rem}
+.alt{background:linear-gradient(180deg,#151a24,#12151c)}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:linear-gradient(180deg,#1b2130,#171c27);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .28s,border-color .28s,box-shadow .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);border-color:rgba(200,162,92,.5);box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.card .ico{
+  width:44px;height:44px;border-radius:11px;display:grid;place-items:center;margin-bottom:1rem;
+  background:rgba(200,162,92,.14);color:var(--gold-2);font-size:1.15rem;font-weight:800;
+}
+.card h3{font-size:1.06rem;margin-bottom:.45rem}
+.card p{font-size:.9rem;color:#a9b1c3;margin:0}
+
+/* works */
+.works-filter{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.7rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.85rem;color:#c3cadb;background:rgba(255,255,255,.03);transition:all .22s;
+}
+.chip:hover{border-color:rgba(200,162,92,.55);color:var(--gold-2)}
+.chip.active{background:linear-gradient(135deg,var(--gold),#a37a35);color:#171a22;border-color:transparent;font-weight:700}
+.works-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:1.25rem}
+.work{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  background:#181d28;transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.work:hover{transform:translateY(-7px);box-shadow:0 22px 46px rgba(0,0,0,.45);border-color:rgba(200,162,92,.45)}
+.work img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.work:hover img{transform:scale(1.06)}
+.work .body{padding:1.1rem 1.2rem 1.3rem}
+.work .tag{font-size:.74rem;color:var(--gold-2);letter-spacing:.1em;text-transform:uppercase}
+.work h3{font-size:1rem;margin:.35rem 0 .5rem}
+.work p{font-size:.86rem;color:#a4acbe;margin:0}
+.work .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.8rem;color:var(--muted)}
+.work .like{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .7rem;border-radius:999px;
+  border:1px solid var(--line);transition:all .22s;
+}
+.work .like:hover{border-color:rgba(200,162,92,.6);color:var(--gold-2)}
+.work .like[data-on="true"]{background:rgba(200,162,92,.18);border-color:var(--gold);color:var(--gold-2)}
+
+/* craft timeline */
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.step{
+  position:relative;padding:1.4rem 1.3rem;border-radius:var(--radius);
+  background:#1a1f2b;border:1px solid var(--line);
+}
+.step .num{font-size:2rem;font-weight:900;color:rgba(200,162,92,.32);line-height:1}
+.step h3{font-size:1rem;margin:.5rem 0 .4rem}
+.step p{font-size:.87rem;color:#a6aebe;margin:0}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split ul{display:grid;gap:.8rem;margin-top:1.2rem}
+.split li{display:flex;gap:.7rem;font-size:.93rem;color:#b6bdcd}
+.split li::before{content:"◆";color:var(--gold);font-size:.7rem;line-height:1.9}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.qa{border:1px solid var(--line);border-radius:12px;background:#191e29;overflow:hidden}
+.qa .q{
+  width:100%;text-align:left;padding:1rem 1.2rem;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;font-weight:600;font-size:.95rem;
+}
+.qa .q::after{content:"＋";color:var(--gold-2);font-weight:700;transition:transform .25s}
+.qa.open .q::after{content:"－"}
+.qa .a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .32s ease,padding .32s ease;font-size:.9rem;color:#a8b0c1}
+.qa.open .a{max-height:360px;padding:0 1.2rem 1.1rem}
+
+/* notes + sidebar list */
+.notes-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem}
+.note{
+  display:flex;gap:1rem;padding:1.1rem;border-radius:12px;border:1px solid var(--line);
+  background:#191e29;transition:border-color .25s,transform .25s;
+}
+.note:hover{border-color:rgba(200,162,92,.45);transform:translateX(4px)}
+.note .date{font-size:.78rem;color:var(--gold-2);white-space:nowrap;letter-spacing:.04em}
+.note h3{font-size:.98rem;margin:0 0 .35rem}
+.note p{font-size:.86rem;color:#a5adbd;margin:0}
+.notelist{display:grid;gap:.9rem}
+.notelist li{
+  padding:.95rem 1.1rem;border-radius:12px;background:linear-gradient(135deg,#1b2130,#161b25);
+  border:1px solid var(--line);font-size:.88rem;color:#b4bccb;display:flex;gap:.7rem;
+}
+.notelist li b{color:var(--gold-2);font-weight:700}
+
+/* search */
+.search-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.3rem;max-width:620px}
+.search-bar input{
+  flex:1 1 240px;padding:.72rem 1rem;border-radius:10px;border:1px solid var(--line);
+  background:#171c27;color:var(--text);font-size:.92rem;
+}
+.search-bar input::placeholder{color:#7d8698}
+.search-bar input:focus{border-color:var(--gold);outline:none}
+.search-bar button{padding:.72rem 1.3rem;border-radius:10px;background:rgba(200,162,92,.16);color:var(--gold-2);border:1px solid rgba(200,162,92,.4);font-weight:600}
+.search-bar button:hover{background:rgba(200,162,92,.28)}
+.empty{color:#8f98aa;font-size:.9rem;padding:.6rem 0}
+
+/* CTA */
+.cta{
+  border-radius:20px;padding:clamp(1.8rem,5vw,3rem);
+  background:
+    radial-gradient(600px 300px at 88% 10%,rgba(200,162,92,.28),transparent 65%),
+    linear-gradient(135deg,#1d2433,#141821);
+  border:1px solid rgba(200,162,92,.32);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.3rem,2.8vw,1.9rem)}
+.cta p{color:#b2bac9;font-size:.94rem;margin:0}
+.cta .btn-wrap{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+
+/* footer */
+footer{background:#0f1218;border-top:1px solid var(--line);padding:2.6rem 0 1.6rem;font-size:.88rem;color:#8d96a8}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1.8rem}
+.foot-grid h4{color:#d8deeb;font-size:.95rem;margin-bottom:.8rem}
+.foot-grid li{margin-bottom:.4rem}
+.foot-grid a:hover{color:var(--gold-2)}
+.foot-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#6f7889;font-size:.8rem;
+}
+
+/* toast + tools */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,140%);
+  background:linear-gradient(135deg,var(--gold),#a37a35);color:#171a22;font-weight:700;
+  padding:.7rem 1.4rem;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.4);
+  transition:transform .35s cubic-bezier(.2,.8,.3,1);z-index:99;font-size:.9rem;
+}
+.toast.show{transform:translate(-50%,0)}
+.float-tools{position:fixed;right:16px;bottom:20px;display:flex;flex-direction:column;gap:.55rem;z-index:70}
+.float-tools button{
+  width:46px;height:46px;border-radius:13px;background:rgba(26,31,43,.94);
+  border:1px solid var(--line);color:var(--gold-2);font-size:.95rem;
+  box-shadow:0 10px 24px rgba(0,0,0,.4);transition:transform .22s,border-color .22s;
+}
+.float-tools button:hover{transform:translateY(-3px);border-color:var(--gold)}
+#toTop{opacity:0;pointer-events:none;transition:opacity .3s,transform .22s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .hero-badge{left:4%;bottom:6%}
+  .split{grid-template-columns:1fr}
+  .notes-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .cta .btn-wrap{justify-content:flex-start}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:rgba(16,19,26,.98);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;backdrop-filter:blur(14px);
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 5%;gap:.15rem}
+  .main-nav a{padding:.75rem .9rem;border-radius:10px}
+  .hero-stats{gap:1.4rem}
+  .float-tools{right:12px;bottom:14px}
+  section{padding:2.4rem 0}
+}
+@media (max-width:480px){
+  .logo{font-size:.92rem;letter-spacing:.1em}
+  .hero-actions .btn{flex:1 1 100%}
+  .hero-badge{position:static;margin-top:1rem;max-width:100%;left:auto;bottom:auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="LUMIÈRE 欧美顶级私人影院 首页">
+      <span class="mark">LD</span>LUMIÈRE 私人影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#values">品牌</a></li>
+        <li><a href="#works">案例</a></li>
+        <li><a href="#craft">工艺</a></li>
+        <li><a href="#news">资讯</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#contact">咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">EST. 2009 · 高端影音空间设计</span>
+        <h1 id="heroTitle">把欧美<em>顶级私人影院</em>的标准，搬进你的家</h1>
+        <p class="lead">LUMIÈRE 专注欧美顶级私人影院定制，从声学校准、光学成像到空间材料，全链路还原影院级沉浸体验。我们相信，真正的私人影院不是把设备堆满房间，而是让影像与声音成为空间里沉默的秩序。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约声学顾问</a>
+          <a class="btn btn-ghost" href="#works">查看落地案例</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>216</dt><dd>已交付影音空间</dd></div>
+          <div><dt>9200hr</dt><dd>平均设计推演时长</dd></div>
+          <div><dt>±1.5dB</dt><dd>声压一致度控制</dd></div>
+          <div><dt>12yr</dt><dd>最长单项目周期</dd></div>
+        </dl>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=1000&q=70" alt="欧美顶级私人影院影音室内景，深色吸音墙面与嵌入式银幕" loading="eager" width="1000" height="750">
+        <div class="hero-badge">
+          <b>Vision · DOLBY · THX</b>
+          参照欧美影院建造标准，逐项完成声学与光学交付验收。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="values" aria-labelledby="valuesTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Brand Standard</span>
+        <h2 id="valuesTitle">欧美顶级私人影院，究竟“顶”在哪里</h2>
+        <p>私人影院的门槛从来不只在预算。欧美顶级私人影院之所以被反复引用，是因为它把观影拆解成可测量、可复现的工程指标：混响时间、本底噪声、THX 参考声压、遮盖比对、视角、色彩管理与整宅集成。以下四项，是我们对“顶级”的日常定义。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>声学先行，设备后置</h3>
+          <p>在设计阶段即确定房间混响时间曲线，墙面采用复合吸声与扩散结构，避免后期靠设备“硬调”。混响落点控制在 0.25–0.4 秒区间，让对白清晰而不干涩。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>屏幕比例与视角严控</h3>
+          <p>依据坐席位置反推银幕尺寸与投射距离，主视觉水平视角落在 36°–52° 之间，确保每一排观众都能获得沉浸但不疲劳的观看体验。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>隐藏式系统集成</h3>
+          <p>中置、环绕、天空声道与投影机全部隐形，检修口与散热路径提前预埋。观影时只看见画面，维护时无需拆改任何装饰面。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>色彩与亮度双校准</h3>
+          <p>开机后完成灰阶、色域与均匀度校准，HDR 峰值亮度与黑位按房间环境光设定，让每一帧画面的细节都被如实地呈现出来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Selected Projects</span>
+        <h2 id="worksTitle">欧美顶级私人影院落地案例</h2>
+        <p>从独栋别墅的地下影音室，到顶层复式的可变空间，每一个案例都以房间原始条件为起点。按空间类型筛选，看看不同尺度下的观影空间如何取舍。</p>
+      </div>
+
+      <div class="works-filter" role="group" aria-label="案例类型筛选">
+        <button class="chip active" data-filter="all">全部案例</button>
+        <button class="chip" data-filter="villa">别墅影音室</button>
+        <button class="chip" data-filter="duplex">复式客厅影院</button>
+        <button class="chip" data-filter="studio">独立片房</button>
+        <button class="chip" data-filter="star" aria-label="明星私宅案例">私宅定制</button>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-cat="villa" data-fav="false">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70" alt="别墅影院影音室，阶梯式坐席与暗色吸音墙面" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">别墅影音室</span>
+            <h3>松屿湖畔 · 42㎡ 阶梯影音室</h3>
+            <p>三段阶梯坐席，前墙暗藏透声幕，环绕箱体全部嵌墙。混响时间实测 0.31 秒，本底噪声 24dB。</p>
+            <div class="meta">
+              <span>2026 · 视听定制</span>
+              <button class="like" data-on="false" aria-label="收藏该案例">♡ <span class="cnt">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="duplex" data-fav="false">
+          <img src="https://images.unsplash.com/photo-1567767292278-a4f21aa2d36e?auto=format&fit=crop&w=800&q=70" alt="复式客厅影院，可变形电视墙与灯光联动" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">复式客厅影院</span>
+            <h3>云栖 · 可变形客厅影院</h3>
+            <p>白天是会客厅，入幕后墙体闭合、遮光帘下降，同一空间切换出完整的杜比全景声观影模式。</p>
+            <div class="meta">
+              <span>2026 · 整宅集成</span>
+              <button class="like" data-on="false" aria-label="收藏该案例">♡ <span class="cnt">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="studio" data-fav="false">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="独立片房，遮光隔音门与专业投影设备" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">独立片房</span>
+            <h3>静室 · 片源与调色审片区</h3>
+            <p>双开隔音门 + 浮筑地面，隔声量达 58dB。兼顾 4K 审片与家庭观影，色彩管理链路全程可切换。</p>
+            <div class="meta">
+              <span>2025 · 影音工程</span>
+              <button class="like" data-on="false" aria-label="收藏该案例">♡ <span class="cnt">74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="star" data-fav="false">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="私宅定制影院，深色木质墙面与线性氛围灯带" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">私宅定制</span>
+            <h3>夜航 · 演艺人士私宅影院</h3>
+            <p>为频繁往返剧组的业主设计：一键“出发模式”关闭全部影音系统，灯光逐步退场，避免空转耗电。</p>
+            <div class="meta">
+              <span>2025 · 定制交付</span>
+              <button class="like" data-on="false" aria-label="收藏该案例">♡ <span class="cnt">163</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="villa" data-fav="false">
+          <img src="https://images.unsplash.com/photo-1615986201152-7686a4867f30?auto=format&fit=crop&w=800&q=70" alt="别墅级影音室后排坐席与顶部星空灯效" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">别墅影音室</span>
+            <h3>归麓 · 双排四座观影院</h3>
+            <p>顶部星空光纤与吸声吊顶结合，座椅角度按 17° 递增排布，后排视线上沿不被前排遮挡。</p>
+            <div class="meta">
+              <span>2025 · 视听定制</span>
+              <button class="like" data-on="false" aria-label="收藏该案例">♡ <span class="cnt">112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="duplex" data-fav="false">
+          <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&w=800&q=70" alt="复式空间观影区，低反光墙面与隐藏式灯带" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">复式客厅影院</span>
+            <h3>弦月 · 大平层客厅影音区</h3>
+            <p>在开放层高下完成声场覆盖，三个环绕声道补足边界反射，观影像素与低反光墙面相互配合。</p>
+            <div class="meta">
+              <span>2024 · 整宅集成</span>
+              <button class="like" data-on="false" aria-label="收藏该案例">♡ <span class="cnt">88</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="worksEmpty" hidden>没有匹配该类型的案例，试试选择“全部案例”。</p>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Our Craft</span>
+        <h2 id="craftTitle">一个欧美顶级私人影院的五个服务环节</h2>
+        <p>从第一次上门测量到最后一次声学校准，我们把每个环节都留在图纸与验收单上，而不是留在口头承诺里。</p>
+      </div>
+      <div class="timeline">
+        <article class="step reveal">
+          <div class="num">01</div>
+          <h3>空间勘测与声学预判</h3>
+          <p>实测房间的长宽高、门窗位置与结构材质，用模态分析预判低频驻波位置，提前给出座椅与设备布局建议。</p>
+        </article>
+        <article class="step reveal">
+          <div class="num">02</div>
+          <h3>方案设计与图纸深化</h3>
+          <p>输出立面、天花、灯位与设备点位图，同步给出预算区间与分期建议，让业主在动工前就能完整看到结果。</p>
+        </article>
+        <article class="step reveal">
+          <div class="num">03</div>
+          <h3>隔声与材料施工</h3>
+          <p>墙体减振、浮筑地面、隔音门与管道消声同步推进，材料进场逐批验收，避免后期返工破坏已完成面层。</p>
+        </article>
+        <article class="step reveal">
+          <div class="num">04</div>
+          <h3>设备安装与系统调试</h3>
+          <p>完成声道延时、电平与分频设置，光学端做亮度与灰阶校准，确保设备参数与房间条件真正对齐。</p>
+        </article>
+        <article class="step reveal">
+          <div class="num">05</div>
+          <h3>验收交付与长期维护</h3>
+          <p>交付时提供完整的参数记录与操作手册，后期可预约复测，随季节与设备更新持续优化声音表现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="splitTitle">
+    <div class="wrap split">
+      <div class="reveal">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院级放映与观看环境，暖色灯光下的银幕画面" loading="lazy" width="900" height="720">
+      </div>
+      <div class="reveal">
+        <span class="kicker" style="font-size:.78rem;letter-spacing:.2em;color:var(--gold);text-transform:uppercase">细节决定观感</span>
+        <h2 id="splitTitle">观影体验的差距，往往藏在看不见的地方</h2>
+        <p>很多影音空间看起来相似，坐下来才分得出高低。欧美顶级私人影院对细节的偏执，主要集中在下面这些容易被忽略的环节——它们不会出现在效果图里，却决定了每一场观影的稳定度。</p>
+        <ul>
+          <li><strong>闷响与共振：</strong>低频驻波会让对白发浑，我们通过墙角低频陷阱与设备摆位共同压制。</li>
+          <li><strong>散热与噪声：</strong>投影与功放的散热风道单独走管，避免噪声通过送回风传进聆听区。</li>
+          <li><strong>遮光与反射：</strong>银幕周边 1.5 米内不设高反光材质，避免画面外溢被二次反射回观众眼中。</li>
+          <li><strong>坐席与视角：</strong>沙发坐高与倾角按银幕下沿反推，长时间观影不产生颈部负担。</li>
+          <li><strong>操作减负：</strong>观影、休息、离场三种场景一键切换，老人与孩子也能独立使用。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Journal &amp; Trends</span>
+        <h2 id="newsTitle">影音观察：欧美顶级私人影院的近期趋势</h2>
+        <p>设备在迭代，但空间逻辑相对稳定。以下是我们近期在项目与行业交流中的一些观察，供正在筹备私人影院的家庭参考。</p>
+      </div>
+      <div class="notes-grid">
+        <div id="newsList" style="display:grid;gap:1rem">
+          <article class="note reveal" data-text="全景声 天空声道 声场覆盖 私人影院 升级">
+            <span class="date">2026.11</span>
+            <div>
+              <h3>天空声道正在从“可选”变成“标配”</h3>
+              <p>新交付项目中，超过七成家庭影院选择在吊顶内预留四个天空声道位置。即便初期不安装，也可先完成走线与结构加强，后期升级不必拆顶。这种“先空间、后设备”的做法，正在成为欧美顶级私人影院定制的常规动作。</p>
+            </div>
+          </article>
+          <article class="note reveal" data-text="激光投影 亮度校准 色彩管理 家庭影院">
+            <span class="date">2026.10</span>
+            <div>
+              <h3>激光光源普及后，亮度调度比亮度数字更重要</h3>
+              <p>投影亮度不再是唯一指标。越来越多业主开始关注动态亮度调节与 HDR 映射策略：同一房间，白天与夜晚使用不同的亮度模式，画面细节与眼睛舒适度可以同时兼顾。我们在交付时会为每种模式分别保留校准参数。</p>
+            </div>
+          </article>
+          <article class="note reveal" data-text="隔声 浮筑地面 隔音门 私人影院施工">
+            <span class="date">2026.09</span>
+            <div>
+              <h3>隔声工程前置，是别墅影院最常见的一次正确决定</h3>
+              <p>独栋别墅若在影音室上方有卧室或客房，隔声方案必须在结构阶段同步考虑。浮筑地面与墙体减振一旦错过施工窗口，后期补救成本可能翻倍，隔声效果却仍难达到设计值。</p>
+            </div>
+          </article>
+          <article class="note reveal" data-text="可变空间 客厅影院 智能场景 家居集成">
+            <span class="date">2026.08</span>
+            <div>
+              <h3>可变空间让客厅影院进入更多家庭</h3>
+              <p>受限于面积，不少家庭选择让客厅承担观影功能。可闭合的遮光系统、可隐藏的银幕与场景化灯光，使同一个客厅在不同时段承担不同角色，这正是复式与大平层项目增长最快的原因。</p>
+            </div>
+          </article>
+        </div>
+        <aside class="reveal" aria-label="影音定制要点">
+          <h3 style="font-size:1.05rem">筹备私人影院的三个提醒</h3>
+          <ul class="notelist">
+            <li><b>先定坐席：</b>坐席位置直接决定银幕尺寸与声道布局，先定家具、后选设备的顺序往往代价更高。</li>
+            <li><b>预留检修：</b>嵌入式设备的检修口、线缆冗余与散热通道要在图纸阶段解决，而不是施工中临时开洞。</li>
+            <li><b>留一次复校：</b>房间干燥、家具进场后声学条件会变化，建议交付三到六个月后安排一次复测与微调。</li>
+            <li><b>关注电源：</b>独立回路与接地质量影响本底噪声，影音室的电源设计应与整宅强电一并规划。</li>
+          </ul>
+          <h3 style="font-size:1.05rem;margin-top:1.6rem">快速检索</h3>
+          <div class="search-bar">
+            <label for="newsSearch" class="sr-only" style="position:absolute;left:-9999px">搜索影音资讯</label>
+            <input id="newsSearch" type="search" placeholder="输入关键词，如：激光投影、隔声" autocomplete="off">
+            <button type="button" id="newsSearchBtn">搜索</button>
+          </div>
+          <p class="empty" id="newsEmpty" hidden>暂无匹配的资讯，试试“隔声”“天空声道”“可变空间”。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于欧美顶级私人影院的常见问题</h2>
+        <p>以下问题来自过去一年业主咨询中出现频率最高的部分，如果你的情况更特殊，欢迎直接与顾问沟通。</p>
+      </div>
+      <div class="faq">
+        <div class="qa">
+          <button class="q" aria-expanded="false">做一个欧美顶级私人影院需要多大面积？</button>
+          <div class="a"><p>真正意义上的独立影音室，建议净空面积不小于 18 平方米、层高不低于 2.8 米，才能容纳合理的坐席排布与声道间距。若面积在 12–18 平方米之间，可通过缩短投射距离、使用高品质透声幕与更紧凑的坐席布局实现，但沉浸感会有所折衷。可变空间方案则不受此限制，重点在于遮光、隔声与设备隐藏。</p></div>
+        </div>
+        <div class="qa">
+          <button class="q" aria-expanded="false">为什么说声学设计要先于设备选型？</button>
+          <div class="a"><p>设备负责还原信号，房间负责承载信号。房间的混响时间、驻波分布与边界反射，决定了同样的设备能发挥出几成实力。先做声学设计，可以避免出现“设备很贵但听得发闷”的典型问题，也能在施工阶段预留合理的材料与结构预算。</p></div>
+        </div>
+        <div class="qa">
+          <button class="q" aria-expanded="false">杜比全景声和传统环绕声，家庭里差别大吗？</button>
+          <div class="a"><p>差别主要在前上方定位与空间的包裹感。天空声道让雨声、飞行轨迹与头顶环境声拥有明确高度信息，对于动作片与演唱会内容提升明显。若吊顶条件允许，建议在结构阶段预留天空声道位置与线管，即便当前使用传统配置，也能在未来平滑升级。</p></div>
+        </div>
+        <div class="qa">
+          <button class="q" aria-expanded="false">影音室的隔声能做到什么程度？</button>
+          <div class="a"><p>在结构阶段介入的项目，独立影音室的隔声量通常可做到 50–60dB，室内正常观影音量下，相邻房间基本听不到内容，仅有极低频轻微可感。需要强调的是，门、窗与管道是隔声最薄弱的环节，方案必须整体考虑，单靠加厚一面墙效果有限。</p></div>
+        </div>
+        <div class="qa">
+          <button class="q" aria-expanded="false">后期维护麻烦吗，会不会影响装修？</button>
+          <div class="a"><p>规范设计的影音空间，设备检修通过隐藏检修口完成，不需要拆改装饰面。投影机滤网清洁、功放散热除尘与声学校准复测可按年预约。我们会在交付时提供完整点位图与参数记录，方便后续维护人员快速定位。</p></div>
+        </div>
+        <div class="qa">
+          <button class="q" aria-expanded="false">预算如何分配比较合理？</button>
+          <div class="a"><p>建议将总预算中约四到五成投入声学结构与隔声工程，三成左右用于显示与音频设备，其余用于坐席、灯光与系统集成。把大部分预算压在设备上、忽略房间条件，往往是最容易后悔的分配方式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2 id="ctaTitle">从一次上门测量开始，聊聊你的观影空间</h2>
+          <p>把房间平面图、层高与使用需求发给我们，顾问会在两个工作日内给出初步的声学建议、空间布局与预算区间。我们更愿意从一个具体的问题聊起——比如你担心的是隔声、遮光，还是坐席数量。</p>
+        </div>
+        <div class="btn-wrap">
+          <a class="btn btn-primary" href="#top" id="copyLink">复制本页链接</a>
+          <a class="btn btn-ghost" href="mailto:studio@lumiere-cinema.example">发送需求邮件</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>LUMIÈRE 私人影院</h4>
+        <p style="color:#7f8798;font-size:.84rem;margin:0">专注欧美顶级私人影院定制与高端影音空间设计，服务范围覆盖别墅影音室、复式客厅影院与独立片房。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#craft">声学设计</a></li>
+          <li><a href="#craft">隔声施工</a></li>
+          <li><a href="#works">整宅影音集成</a></li>
+          <li><a href="#news">设备调试与复校</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#values">品牌标准</a></li>
+          <li><a href="#works">落地案例</a></li>
+          <li><a href="#news">影音观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>咨询专线：400-820-1968</li>
+          <li>工作时间：周一至周六 10:00–19:00</li>
+          <li>体验中心：静安 · 影音样板间（预约制）</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 LUMIÈRE 私人影院 · 保留所有权利</span>
+      <span>欧美顶级私人影院 · 家庭影院定制 · 高端影音设计</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button type="button" id="shareBtn" aria-label="分享本页">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+  </button>
+  <button type="button" id="toTop" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"LUMIÈRE 私人影院",
+  "alternateName":"欧美顶级私人影院定制",
+  "description":"专注欧美顶级私人影院定制与高端家庭影院设计，提供声学设计、隔声施工、设备调试与长期维护服务。",
+  "url":"https://www.lumiere-cinema.example/",
+  "telephone":"400-820-1968",
+  "areaServed":"中国",
+  "foundingDate":"2009",
+  "knowsAbout":["欧美顶级私人影院","家庭影院定制","高端影音设计","杜比全景声","声学设计","隔声施工"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "telephone":"400-820-1968",
+    "contactType":"客户咨询",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"LUMIÈRE 私人影院",
+  "url":"https://www.lumiere-cinema.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.lumiere-cinema.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 案例筛选 ---- */
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('#worksGrid .work');
+  var worksEmpty = document.getElementById('worksEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      works.forEach(function(w){
+        var match = (f === 'all' || w.dataset.cat === f);
+        w.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      worksEmpty.hidden = visible !== 0;
+    });
+  });
+
+  /* ---- 收藏 / 点赞（数字变化） ---- */
+  document.querySelectorAll('.work .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.dataset.on === 'true';
+      var cntEl = btn.querySelector('.cnt');
+      var n = parseInt(cntEl.textContent, 10);
+      if(on){
+        btn.dataset.on = 'false';
+        btn.firstChild.textContent = '♡ ';
+        cntEl.textContent = n - 1;
+        showToast('已取消收藏该案例');
+      }else{
+        btn.dataset.on = 'true';
+        btn.firstChild.textContent = '♥ ';
+        cntEl.textContent = n + 1;
+        showToast('已收藏该案例，可在咨询时提及');
+      }
+    });
+  });
+
+  /* ---- FAQ 展开折叠 ---- */
+  document.querySelectorAll('.qa .q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var qa = q.parentElement;
+      var open = qa.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---- 资讯搜索过滤 ---- */
+  var newsInput = document.getElementById('newsSearch');
+  var newsBtn = document.getElementById('newsSearchBtn');
+  var newsItems = document.querySelectorAll('#newsList .note');
+  var newsEmpty = document.getElementById('newsEmpty');
+
+  function doSearch(){
+    var kw = (newsInput.value || '').trim().toLowerCase();
+    if(!kw){
+      newsItems.forEach(function(n){ n.style.display = ''; });
+      newsEmpty.hidden = true;
+      return;
+    }
+    var found = 0;
+    newsItems.forEach(function(n){
+      var hay = (n.dataset.text + ' ' + n.textContent).toLowerCase();
+      var hit = hay.indexOf(kw) !== -1;
+      n.style.display = hit ? '' : 'none';
+      if(hit) found++;
+    });
+    newsEmpty.hidden = found !== 0;
+    if(found === 0){
+      showToast('没有找到相关内容，换个关键词试试');
+    }else{
+      showToast('找到 ' + found + ' 条相关资讯');
+    }
+  }
+  newsBtn.addEventListener('click', doSearch);
+  newsInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  newsInput.addEventListener('input', function(){
+    if(newsInput.value.trim() === ''){ doSearch(); }
+  });
+
+  /* ---- 复制链接 ---- */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    function done(){
+      showToast('本页链接已复制，欢迎分享');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* ---- 分享提示 ---- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '欧美顶级私人影院定制与高端影音空间设计',
+        url: window.location.href
+      }).catch(function(){});
+    }else{
+      showToast('长按页面地址即可分享给朋友');
+    }
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---- 滚动：回到顶部显隐 + 导航高亮 + 入场动效 ---- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+
+  function onScroll(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+
+    var pos = window.scrollY + 140;
+    var currentId = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', href === currentId);
+    });
+  }
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){ onScroll(); ticking = false; });
+      ticking = true;
+    }
+  }, { passive: true });
+  onScroll();
+
+  /* ---- Reveal ---- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
